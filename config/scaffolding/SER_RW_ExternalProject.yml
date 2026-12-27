@@ -13,9 +13,3 @@ packages:
   gitUrl: https://github.com/ArtiKhareNew
   gitUsername: Radhika82
   gitBranch: main
-- name: substractpackage
-  version: "5.0"
-  gitServerName: srcCtrl_gitlab_RW
-  gitUrl: https://gitlab.com/ArtiKhareGitlab
-  gitUsername: ArtiKhareGitlab
-  gitBranch: newbranch
