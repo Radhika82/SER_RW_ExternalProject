@@ -19,12 +19,6 @@ packages:
   gitUrl: https://gitlab.com/ArtiKhareGitlab
   gitUsername: ArtiKhareGitlab
   gitBranch: newbranch
-- name: upperfspackage
-  version: "5.0"
-  gitServerName: srcCtrl_bitbucket_RW1
-  gitUrl: https://bitbucket.org/testartiibm
-  gitUsername: artikhare
-  gitBranch: master
 - name: AzRepoMultiplyPackage
   gitServerName: srcCtrl_shared_AzRepos_RW
   gitUrl: https://dev.azure.com/ArtiKhare/AzRepoMultiplyPackage/_git
