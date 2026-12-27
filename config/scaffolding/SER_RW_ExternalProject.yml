@@ -7,3 +7,8 @@ packages:
   gitUrl: https://github.com/Radhika82
   gitUsername: Radhika82
   gitBranch: main
+- name: GithubPackageDebuglog
+  gitServerName: RW_SER_GH_SH
+  gitUrl: https://github.com/ArtiKhareNew
+  gitUsername: Radhika82
+  gitBranch: main
