@@ -19,8 +19,3 @@ packages:
   gitUrl: https://gitlab.com/ArtiKhareGitlab
   gitUsername: ArtiKhareGitlab
   gitBranch: newbranch
-- name: AzRepoMultiplyPackage
-  gitServerName: srcCtrl_shared_AzRepos_RW
-  gitUrl: https://dev.azure.com/ArtiKhare/AzRepoMultiplyPackage/_git
-  gitUsername: ArtiKhare
-  gitBranch: main
