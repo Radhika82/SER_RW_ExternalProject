@@ -8,7 +8,13 @@ packages:
   gitUsername: Radhika82
   gitBranch: main
 - name: GithubPackageDebuglog
+  version: "2.0"
   gitServerName: RW_SER_GH_SH
   gitUrl: https://github.com/ArtiKhareNew
   gitUsername: Radhika82
   gitBranch: main
+- name: substractpackage
+  gitServerName: srcCtrl_gitlab_RW
+  gitUrl: https://gitlab.com/ArtiKhareGitlab
+  gitUsername: ArtiKhareGitlab
+  gitBranch: newbranch
