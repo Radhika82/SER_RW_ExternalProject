@@ -14,7 +14,13 @@ packages:
   gitUsername: Radhika82
   gitBranch: main
 - name: substractpackage
+  version: "5.0"
   gitServerName: srcCtrl_gitlab_RW
   gitUrl: https://gitlab.com/ArtiKhareGitlab
   gitUsername: ArtiKhareGitlab
   gitBranch: newbranch
+- name: upperfspackage
+  gitServerName: srcCtrl_bitbucket_RW1
+  gitUrl: https://bitbucket.org/testartiibm
+  gitUsername: artikhare
+  gitBranch: master
