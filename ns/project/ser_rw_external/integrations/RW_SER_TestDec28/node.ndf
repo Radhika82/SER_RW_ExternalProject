@@ -46,7 +46,7 @@
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
     <value name="lastModifiedBy">radhika.warrier@ibm.com</value>
-    <value name="lastModifiedDate">1798398621117</value>
+    <value name="lastModifiedDate">1798398939788</value>
     <value name="displayName">RW_SER_TestDec28</value>
     <value name="description"></value>
     <record name="stepNodeHints" javaclass="com.wm.util.Values">
@@ -70,33 +70,10 @@
         <null name="mapSet"/>
         <null name="outputMapSet"/>
         <Boolean name="serviceReferenceResolved">true</Boolean>
-        <value name="nodePathForDebug">0</value>
         <Boolean name="xmlMapsetSupported">true</Boolean>
+        <value name="nodePathForDebug">0</value>
       </record>
       <record name="/1" javaclass="com.wm.util.Values">
-        <null name="name"/>
-        <value name="itemType">PACKAGES</value>
-        <record name="serviceInfo" javaclass="com.wm.util.Values">
-          <value name="groupDisplayName">upperfspackage</value>
-          <value name="groupName">upperfspackage;5.0</value>
-          <null name="services"/>
-        </record>
-        <Boolean name="isProjectPackage">false</Boolean>
-        <record name="serviceName" javaclass="com.wm.util.Values">
-          <value name="description">UpperFSPackage:upperfs</value>
-          <value name="serviceName">UpperFSPackage:upperfs</value>
-          <value name="displayName">upperfs</value>
-        </record>
-        <null name="outputMapSet"/>
-        <null name="mapSet"/>
-        <number name="ui_step_index" type="Long">2</number>
-        <value name="nodePathNew">1</value>
-        <number name="nodeIndex" type="Long">1</number>
-        <number name="lineNumberForDebug" type="Long">2</number>
-        <Boolean name="serviceReferenceResolved">true</Boolean>
-        <value name="nodePathForDebug">1</value>
-      </record>
-      <record name="/2" javaclass="com.wm.util.Values">
         <null name="name"/>
         <value name="itemType">PACKAGES</value>
         <record name="serviceInfo" javaclass="com.wm.util.Values">
