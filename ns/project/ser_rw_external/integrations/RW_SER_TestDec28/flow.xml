@@ -125,4 +125,8 @@
   <COMMENT></COMMENT>
 </MAP>
 </INVOKE>
+
+<INVOKE NAME="GithubPackageDebuglog" SERVICE="GithubPackageDebuglog:debuglogFS">
+  <COMMENT></COMMENT>
+</INVOKE>
 </FLOW>
